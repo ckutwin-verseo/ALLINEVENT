@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mobilne kasyno i fotobudki na eventy i wesela – ALL IN EVENT</title>
 <meta name="description" content="Mobilne kasyno z krupierami i fotobudki: 360°, fotolustro i AI na eventy firmowe, wesela i urodziny. Do kasyna fotobudka gratis. Zapytaj o termin i cenę.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23B20E29'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="logo/znak-all-in-event.svg" type="image/svg+xml">
 <script>(function(d){d.className=d.className.replace('no-js',location.hash==='#static'?'static':'js')})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,8 +114,12 @@ figure{margin:0}
 .site-header .logo{color:#fff}
 .bar{position:relative}
 .bar-in{height:var(--barh);display:flex;align-items:center;gap:20px}
-.logo{display:inline-flex;align-items:center;min-height:44px;gap:.24em;font:700 1.75rem/1 var(--f-head);letter-spacing:-.005em;color:var(--ink);white-space:nowrap;flex:none}
-.logo .logo-b{font-weight:400}
+.logo{display:inline-flex;align-items:center;min-height:44px;flex:none}
+/* Logo SVG: nad ciemnym hero negatyw, w białym pasku po przewinięciu wersja kolorowa */
+.logo-img{display:block;width:auto;height:46px}
+.logo-pos{display:none}
+.site-header.is-float .logo-neg{display:none}
+.site-header.is-float .logo-pos{display:block}
 .nav{margin-left:auto}
 .nav > ul{display:flex;align-items:center;gap:2px}
 .nav-link{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:var(--r-btn);font:600 1rem/1 var(--f-text);color:#fff;white-space:nowrap;transition:background-color .2s var(--ease)}
@@ -147,7 +151,7 @@ figure{margin:0}
 .mnav{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;padding:8px var(--gutter) calc(16px + env(safe-area-inset-bottom,0px));background:var(--black);color:#fff;opacity:0;visibility:hidden;transition:opacity .25s var(--ease),visibility 0s linear .25s}
 .mnav.open{opacity:1;visibility:visible;transition:opacity .25s var(--ease),visibility 0s}
 .mnav-top{display:flex;justify-content:space-between;align-items:center;min-height:56px}
-.mnav-top .logo{color:#fff;font-size:1.5rem}
+.mnav-top .logo-img{height:40px}
 .x-btn{position:relative;width:48px;height:48px;border-radius:var(--r-btn);background:var(--black-2);flex:none}
 .x-btn::before,.x-btn::after{content:"";position:absolute;left:50%;top:50%;width:20px;height:2px;border-radius:1px;background:#fff;translate:-50% -50%;rotate:45deg}
 .x-btn::after{rotate:-45deg}
@@ -268,7 +272,8 @@ figure{margin:0}
   .akar-cta .btn{width:100%}
 }
 /* ---------- Atrakcje, wariant 3 (próba): ta sama karuzela w białym, nieprzezroczystym kafelku na kolorowym zdjęciu w tle; strzałki po bokach nazwy usługi ---------- */
-.akar-kafel .atr-bg::after{display:none}
+/* Zdjęcie w tle przyciemnione o 30% na czarno, jak w pozostałych sekcjach ze zdjęciem w tle */
+.akar-kafel .atr-bg::after{background:rgba(0,0,0,.3)}
 .akar-kafel{padding-block:calc(var(--sec) / 2)}
 .akar-card{position:relative;background:#fff;padding:clamp(12px,2vw,28px) clamp(24px,4vw,56px);border-radius:20px;box-shadow:var(--e2)}
 .akar-kafel .akar-grid{max-width:none;margin:0;grid-template-columns:minmax(0,1fr) minmax(0,520px);column-gap:clamp(32px,5vw,72px)}
@@ -410,7 +415,7 @@ figure{margin:0}
 .galeria{position:relative;isolation:isolate;background:#000}
 /* Tło: czysto czarna sekcja z kurtyną lampek u góry (zdjęcie ma czerń 0,0,0, więc zlewa się z sekcją); u góry czarny gradient, żeby nagłówek był lepiej widoczny */
 .galeria .atr-bg{background:#000}
-.galeria .atr-bg::after{background:linear-gradient(180deg,rgba(0,0,0,.8) 0%,rgba(0,0,0,.45) 28%,rgba(0,0,0,0) 60%)}
+.galeria .atr-bg::after{background:linear-gradient(180deg,rgba(0,0,0,.8) 0%,rgba(0,0,0,.45) 28%,rgba(0,0,0,0) 60%),rgba(0,0,0,.3)}
 .galeria .atr-bg img{position:absolute;top:0;left:50%;translate:-50% 0;width:100%;min-width:900px;height:auto}
 /* Nagłówek z tekstem po lewej, przyciski po prawej, na wysokości nagłówka */
 .gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px 32px;margin-bottom:clamp(32px,3vw,48px)}
@@ -434,10 +439,10 @@ figure{margin:0}
   .gal-cta .btn{width:100%}
 }
 
-/* ---------- FAQ: jasna sekcja; wyśrodkowany nagłówek, pod nim dwie kolumny pytań bez kategorii; w tle złote konfetti ---------- */
+/* ---------- FAQ: wyśrodkowany nagłówek, pod nim dwie kolumny pytań bez kategorii w białym kafelku; w tle zdjęcie z imprezy ---------- */
 .faq{position:relative;isolation:isolate;padding-block:calc(var(--sec) / 2);background:var(--black)}
-/* Tło: złote konfetti na czerni; cała treść w jednym białym kafelku, pytania bez własnych kafelków, tylko ze strzałką */
-.faq .atr-bg::after{display:none}
+/* Tło: tańczący goście w niebieskim dymie; cała treść w jednym białym kafelku, pytania bez własnych kafelków, tylko ze strzałką */
+.faq .atr-bg::after{background:rgba(0,0,0,.3)}
 .faq .atr-bg img{object-position:50% 40%}
 .faq-card{background:#fff;padding:clamp(20px,4vw,56px);border-radius:20px;box-shadow:var(--e2)}
 .faq-head{max-width:760px;margin:0 auto clamp(40px,4vw,56px);text-align:center}
@@ -466,8 +471,10 @@ figure{margin:0}
   .faq-a{padding:0 0 20px}
 }
 
-/* ---------- Kontakt: czarny gradient jak kasyno; po prawej biała karta formularza w dwóch krokach ---------- */
-.kontakt{background:var(--black) linear-gradient(to bottom right,var(--black) 0%,var(--black) 30%,var(--graphite) 100%)}
+/* ---------- Kontakt: tło ze złotym konfetti na czerni, z lekkim ciemnieniem od lewej pod tekstem; po prawej biała karta formularza w jednym kroku ---------- */
+.kontakt{position:relative;isolation:isolate;background:var(--black)}
+.kontakt .atr-bg::after{background:linear-gradient(90deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.2) 55%,rgba(0,0,0,0) 100%),rgba(0,0,0,.3)}
+.kontakt .atr-bg img{object-position:50% 40%}
 .kt-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:var(--col-gap);align-items:start}
 .kt-head{grid-column:1 / 6;grid-row:1}
 .kt-head .lead{margin-top:20px;color:var(--on-dark-2)}
@@ -531,7 +538,7 @@ figure{margin:0}
 /* ---------- Stopka: czarna; marka z opisem, atrakcje, skróty, kontakt; na dole prawa autorskie i polityka prywatności ---------- */
 .footer{background:var(--black);color:var(--on-dark-2);padding:clamp(48px,5vw,80px) 0 12px}
 .ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));column-gap:var(--col-gap);row-gap:40px;align-items:start}
-.ft-brand .logo{color:#fff}
+.ft-brand .logo-img{height:60px}
 .ft-brand p{max-width:34ch;margin-top:16px;font-size:.9375rem;line-height:1.6}
 .ft-h{margin:0 0 12px;font:700 1.125rem/1.2 var(--f-head);letter-spacing:-.005em;color:#fff}
 .ft-col ul{display:grid;margin:0;padding:0;list-style:none}
@@ -582,7 +589,7 @@ figure{margin:0}
 @media (max-width:1023px){
   :root{--barh:68px}
   .nav{display:none}
-  .logo{font-size:1.5rem}
+  .logo-img{height:40px}
   .bar-cta{margin-left:auto}
   .icon-btn{display:grid}
   .hero-bg img{object-position:66% 42%}
@@ -632,7 +639,7 @@ figure{margin:0}
 <header class="site-header" id="site-header">
   <div class="bar">
     <div class="wrap bar-in">
-      <a class="logo" href="#top" aria-label="ALL IN EVENT, strona główna"><span>ALL IN</span><span class="logo-b">EVENT</span></a>
+      <a class="logo" href="#top" aria-label="ALL IN EVENT, strona główna"><img class="logo-img logo-neg" src="logo/logo-all-in-event-negatyw.svg" alt="" width="186" height="66"><img class="logo-img logo-pos" src="logo/logo-all-in-event.svg" alt="" width="186" height="66"></a>
       <nav class="nav" aria-label="Menu główne">
         <ul>
           <li>
@@ -671,7 +678,7 @@ figure{margin:0}
 
 <div class="mnav on-dark" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
   <div class="mnav-top">
-    <span class="logo"><span>ALL IN</span><span class="logo-b">EVENT</span></span>
+    <span class="logo"><img class="logo-img" src="logo/logo-all-in-event-negatyw.svg" alt="ALL IN EVENT" width="186" height="66"></span>
     <button class="x-btn" type="button" id="mnav-close" aria-label="Zamknij menu"></button>
   </div>
   <ul class="mnav-links">
@@ -1098,7 +1105,7 @@ figure{margin:0}
 
   <!-- FAQ: jasna sekcja; wyśrodkowany nagłówek i dwie kolumny pytań bez kategorii, odpowiedzi tylko z materiałów klienta -->
   <section class="sec faq" id="faq" aria-labelledby="faq-title">
-    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-faq-konfetti.jpg" srcset="img/tlo-faq-konfetti-1200.jpg 1200w, img/tlo-faq-konfetti.jpg 2400w" sizes="100vw" alt="" width="2400" height="1340" loading="lazy" decoding="async"></span>
+    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-faq-impreza.jpg" srcset="img/tlo-faq-impreza-1200.jpg 1200w, img/tlo-faq-impreza.jpg 2400w" sizes="100vw" alt="" width="2400" height="1194" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="faq-card">
       <div class="faq-head" data-reveal>
@@ -1162,6 +1169,7 @@ figure{margin:0}
 
   <!-- KONTAKT: po lewej nagłówek i telefon; po prawej karta formularza w jednym kroku z siedmioma polami (pokazowy, docelowo wtyczka formularzy WordPressa) -->
   <section class="sec kontakt on-dark" id="kontakt" aria-labelledby="kt-title">
+    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-kontakt-konfetti.jpg" srcset="img/tlo-kontakt-konfetti-1200.jpg 1200w, img/tlo-kontakt-konfetti.jpg 2400w" sizes="100vw" alt="" width="2400" height="1340" loading="lazy" decoding="async"></span>
     <div class="wrap kt-grid">
       <div class="kt-head" data-reveal>
         <h2 class="h2" id="kt-title">Zapytaj o&nbsp;wolny termin</h2>
@@ -1249,7 +1257,7 @@ figure{margin:0}
   <div class="wrap">
     <div class="ft-grid">
       <div class="ft-brand">
-        <a class="logo" href="#top" aria-label="ALL IN EVENT, początek strony"><span>ALL IN</span><span class="logo-b">EVENT</span></a>
+        <a class="logo" href="#top" aria-label="ALL IN EVENT, początek strony"><img class="logo-img" src="logo/logo-all-in-event-negatyw.svg" alt="" width="186" height="66"></a>
         <p>Mobilne kasyno i&nbsp;fotobudki na eventy firmowe, wesela i&nbsp;urodziny. Gramy na żetony bez wartości.</p>
       </div>
       <nav class="ft-col" aria-label="Atrakcje w stopce">

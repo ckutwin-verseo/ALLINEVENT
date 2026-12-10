@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-38 -37.5 76 76" width="152" height="152" fill-rule="evenodd" role="img" aria-labelledby="aiezn-t">
+<title id="aiezn-t">ALL IN EVENT</title>
+<defs>
+  <mask id="aiezn-gap" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120">
+    <rect x="-60" y="-60" width="120" height="120" fill="#fff"/>
+    <rect x="-25" y="-35" width="50" height="70" rx="6" transform="rotate(9 0 45)" fill="#000" stroke="#000" stroke-width="5"/>
+  </mask>
+</defs>
+<g mask="url(#aiezn-gap)">
+  <g transform="rotate(-9 0 45)">
+    <rect x="-25" y="-35" width="50" height="70" rx="6" fill="#FFFFFF"/>
+    <g fill="#16171F"><path d="M-21.87,-21.5L-19.05,-30.5L-16.96,-30.5L-14.13,-21.5L-16.12,-21.5L-16.79,-23.64L-19.21,-23.64L-19.88,-21.5ZM-18,-27.48L-17.29,-25.24L-18.71,-25.24Z"/><path transform="translate(-18 -16.5) scale(6.6)" d="M0,-.5C.16,-.27 .5,-.12 .5,.12C.5,.31 .31,.41 .13,.31Q.15,.47 .24,.55L-.24,.55Q-.15,.47 -.13,.31C-.31,.41 -.5,.31 -.5,.12C-.5,-.12 -.16,-.27 0,-.5Z"/></g>
+  </g>
+</g>
+<g transform="rotate(9 0 45)">
+  <rect x="-25" y="-35" width="50" height="70" rx="6" fill="#B20E29"/>
+  <g fill="#FFFFFF"><path d="M-21.87,-21.5L-19.05,-30.5L-16.96,-30.5L-14.13,-21.5L-16.12,-21.5L-16.79,-23.64L-19.21,-23.64L-19.88,-21.5ZM-18,-27.48L-17.29,-25.24L-18.71,-25.24Z"/><path transform="translate(-18 -16.5) scale(.235)" d="M0,-15Q4.05,-6.44 11,0Q4.05,6.44 0,15Q-4.05,6.44 -11,0Q-4.05,-6.44 0,-15Z"/><path d="M0,-15Q4.05,-6.44 11,0Q4.05,6.44 0,15Q-4.05,6.44 -11,0Q-4.05,-6.44 0,-15Z"/></g>
+</g>
+</svg>

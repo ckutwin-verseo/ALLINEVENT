@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALL IN EVENT – logo, podgląd</title>
+<style>
+  body{margin:0;font:400 15px/1.5 system-ui,sans-serif;color:#16171F;background:#F4F4F6}
+  main{max-width:1100px;margin:0 auto;padding:40px 24px 64px;display:grid;gap:24px}
+  h1{margin:0;font-size:22px}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+  .tile{display:grid;place-items:center;gap:16px;min-height:260px;padding:40px;border-radius:16px}
+  .tile p{margin:0;font-size:13px;opacity:.7}
+  .light{background:#fff}
+  .dark{background:#0C0D10;color:#fff}
+  .sizes{display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+</style>
+</head>
+<body>
+<main>
+  <h1>ALL IN EVENT – logo</h1>
+  <div class="row">
+    <div class="tile light"><img src="logo-all-in-event.svg" alt="ALL IN EVENT" width="372"><p>logo-all-in-event.svg – na jasne tła</p></div>
+    <div class="tile dark"><img src="logo-all-in-event-negatyw.svg" alt="ALL IN EVENT" width="372"><p>logo-all-in-event-negatyw.svg – na ciemne tła</p></div>
+  </div>
+  <div class="row">
+    <div class="tile light"><img src="znak-all-in-event.svg" alt="ALL IN EVENT" width="152"><p>znak-all-in-event.svg – sam znak</p></div>
+    <div class="tile dark"><img src="znak-all-in-event-negatyw.svg" alt="ALL IN EVENT" width="152"><p>znak-all-in-event-negatyw.svg – sam znak na ciemne tła</p></div>
+  </div>
+  <div class="row">
+    <div class="tile light">
+      <div class="sizes">
+        <img src="logo-all-in-event.svg" alt="" height="48">
+        <img src="znak-all-in-event.svg" alt="" height="48">
+        <img src="znak-all-in-event.svg" alt="" height="32">
+        <img src="znak-all-in-event.svg" alt="" height="16">
+      </div>
+      <p>Wysokość 48 px (nagłówek strony), znak 48, 32 i 16 px (ikona karty)</p>
+    </div>
+    <div class="tile dark">
+      <div class="sizes">
+        <img src="logo-all-in-event-negatyw.svg" alt="" height="48">
+        <img src="znak-all-in-event-negatyw.svg" alt="" height="48">
+        <img src="znak-all-in-event-negatyw.svg" alt="" height="32">
+        <img src="znak-all-in-event-negatyw.svg" alt="" height="16">
+      </div>
+      <p>To samo na ciemnym tle</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>
