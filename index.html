@@ -682,6 +682,50 @@ figure{margin:0}
   .dock .btn{--bh:49px;width:100%;padding:0 12px}
 }
 </style>
+<style>
+/* ===== Ciemne sekcje bez białych kafelków =====
+   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka, na czarno-białym, mocno przyciemnionym zdjęciu:
+   czarne tło i jasne teksty. Biały zostaje tylko formularz kontaktowy. Ciemne kafelki ze zdjęciami zostają. */
+:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:var(--black);color:var(--on-dark-2)}
+/* Zdjęcia z głównej makiety wracają jako tło: czarno-białe i mocno przyciemnione (90% czerni) */
+:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg{background:#000}
+:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg img{filter:grayscale(1)}
+:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg::after{background:rgba(0,0,0,.9)}
+:is(.akar-kafel,.kasyno,.faq,.pakiety) :is(h2,h3){color:#fff}
+:is(.akar-kafel,.kasyno,.faq,.pakiety) :focus-visible{outline-color:#fff}
+.akar-card,.ksn-card,.faq-card,.pk-card{padding:0;border-radius:0;background:none;box-shadow:none}
+
+/* Atrakcje */
+.akar-kafel .akar-head .lead{color:var(--on-dark-2)}
+.akar-kafel .akar-cta .btn-tonal{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.akar-kafel .akar-cta .btn-tonal:hover{background:rgba(255,255,255,.14)}
+
+/* Kasyno: dwa bloki bez kafelków, więc większy odstęp między nimi */
+.kasyno .ksn-cards{gap:clamp(72px,8vw,120px)}
+.kasyno .ksn-lead{color:var(--on-dark-2)}
+.kasyno .ksn-games li,.kasyno .ksn-step{color:#fff}
+.kasyno .ksn-cta .atr-tel{color:var(--on-dark-2)}
+.kasyno .ksn-cta .atr-tel a{color:#fff}
+.kasyno .ksn-axis li:not(:last-child)::after{background:rgba(255,255,255,.2)}
+
+/* Pakiety: boczne pakiety na ciemnoszarych kafelkach zamiast jasnych, środkowy bez zmian */
+.pakiety .pk-head .lead,.pakiety .pk-note{color:var(--on-dark-2)}
+.pakiety .pk-item{background:var(--black-2);color:var(--on-dark-2)}
+.pakiety .pk-name,.pakiety .pk-price,.pakiety .pk-list li{color:#fff}
+.pakiety .pk-price small{color:rgba(255,255,255,.7)}
+.pakiety .pk-gift{background:rgba(255,255,255,.08);color:var(--on-dark-2)}
+.pakiety .pk-gift-t{color:#fff}
+.pakiety .btn-tonal{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.pakiety .btn-tonal:hover{background:rgba(255,255,255,.14)}
+
+/* Pytania: jasne linie, białe pytania i strzałki */
+.faq .faq-head .lead{color:var(--on-dark-2)}
+.faq .faq-list details{border-bottom-color:rgba(255,255,255,.16)}
+.faq .faq-list summary{color:#fff}
+.faq .faq-list summary:hover{color:var(--brand)}
+.faq .faq-a{color:var(--on-dark-2)}
+.faq .faq-a a{color:#fff}
+</style>
 <noscript><style>.atr-panel[hidden]{display:grid}.atr-panel + .atr-panel{margin-top:48px}</style></noscript>
 </head>
 
