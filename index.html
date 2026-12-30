@@ -704,9 +704,15 @@ figure{margin:0}
 .kasyno .ksn-cta .atr-tel a{color:#fff}
 .kasyno .ksn-axis li:not(:last-child)::after{background:rgba(255,255,255,.2)}
 
-/* Pakiety: boczne pakiety na ciemnoszarych kafelkach zamiast jasnych, środkowy bez zmian */
+/* Pakiety: czarne kafelki z cienką ramką i ikoną przy nazwie (jak na podstronie Mobilne kasyno), plakietka siedzi na górnej ramce */
 .pakiety .pk-head .lead,.pakiety .pk-note{color:var(--on-dark-2)}
-.pakiety .pk-item{background:var(--black-2);color:var(--on-dark-2)}
+.pakiety .pk-item{overflow:visible;padding:clamp(24px,2.2vw,32px);border:1px solid rgba(255,255,255,.18);background:#000;color:var(--on-dark-2)}
+.pakiety .pk-badge{position:absolute;top:0;left:clamp(24px,2.2vw,32px);translate:0 -50%}
+.pakiety .pk-for{margin-top:0}
+.pakiety .pk-name{font-size:clamp(1.25rem,.9rem + 1vw,1.625rem)}
+.gr-top{display:flex;align-items:center;gap:14px}
+.gr-ic{flex:none;width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:#E9C9A6}
+@media (max-width:1023px){.pakiety .pk-grid{row-gap:32px}}
 .pakiety .pk-name,.pakiety .pk-price,.pakiety .pk-list li{color:#fff}
 .pakiety .pk-price small{color:rgba(255,255,255,.7)}
 .pakiety .pk-gift{background:rgba(255,255,255,.08);color:var(--on-dark-2)}
@@ -1217,7 +1223,7 @@ figure{margin:0}
   </section>
 
   <!-- PAKIETY I CENNIK: zdjęcie w tle przyciemnione o 30%, całość w jednym białym kafelku: wyśrodkowany nagłówek, trzy pakiety
-       (środkowy, najczęściej wybierany, na ciemnym kafelku ze zdjęciem żetonów), pod nimi uwagi o łączeniu ofert i dojeździe.
+       (czarne kafelki z ramką i ikoną, najczęściej wybierany ma plakietkę), pod nimi uwagi o łączeniu ofert i dojeździe.
        Nazwy, ceny i gratisy ze stagingu; opisy pakietów dopisane (tam był lorem ipsum), wszystko do potwierdzenia z klientem -->
   <section class="sec pakiety" id="pakiety" aria-labelledby="pk-title">
     <div class="wrap">
@@ -1229,7 +1235,7 @@ figure{margin:0}
 
         <div class="pk-grid">
           <article class="pk-item" data-reveal>
-            <h3 class="pk-name">Wesele / Urodziny</h3>
+            <div class="gr-top"><svg class="gr-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 42h40"/><path d="M8 42V31a3 3 0 0 1 3-3h26a3 3 0 0 1 3 3v11"/><path d="M14 28v-7a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v7"/><path d="M8 34c2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0"/><path d="M24 14.500c-3.200-2.300-5.500-4.200-5.500-6.800 0-3.500 4.200-4.200 5.500-1.300 1.300-2.900 5.500-2.200 5.500 1.300 0 2.600-2.300 4.500-5.500 6.800z" fill="currentColor" stroke="none"/></svg><h3 class="pk-name">Wesele / Urodziny</h3></div>
             <p class="pk-for">Fotobudka z&nbsp;obsługą na wesele, urodziny albo osiemnastkę.</p>
             <p class="pk-price"><small>od</small> 1&nbsp;490&nbsp;zł</p>
             <ul class="pk-list">
@@ -1243,13 +1249,12 @@ figure{margin:0}
               <p class="pk-gift-t">Gratis: telefon życzeń</p>
               <p>Stylowy telefon do nagrywania życzeń głosowych gości.</p>
             </div>
-            <a class="btn btn-tonal" href="#fcard">Wybierz pakiet</a>
+            <a class="btn btn-tonal" href="#fcard">Zapytaj o&nbsp;ofertę</a>
           </article>
 
-          <article class="pk-item pk-hot" data-reveal style="--d:90ms">
-            <span class="pk-bg" aria-hidden="true"><img src="img/tlo-kasyno-zetony.jpg" srcset="img/tlo-kasyno-zetony-700.jpg 700w, img/tlo-kasyno-zetony.jpg 1200w" sizes="(max-width:1023px) 100vw, 420px" alt="" width="1200" height="733" loading="lazy" decoding="async"></span>
+          <article class="pk-item" data-reveal style="--d:90ms">
             <p class="pk-badge">Najczęściej wybierany</p>
-            <h3 class="pk-name">Kasyno + Fotobudka</h3>
+            <div class="gr-top"><svg class="gr-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 13h7l3.500-5h13l3.500 5h7a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V16a3 3 0 0 1 3-3z"/><circle cx="24" cy="26" r="10"/><path d="M24 19.500c-1.500 2.400-5 4-5 6.700 0 2.700 3.100 3.300 4.400 1.300L22.300 31.200h3.400l-1.100-3.700c1.300 2 4.400 1.400 4.400-1.300 0-2.700-3.500-4.300-5-6.700z" fill="currentColor" stroke="none"/></svg><h3 class="pk-name">Kasyno + Fotobudka</h3></div>
             <p class="pk-for">Stoły do gry z&nbsp;krupierami i&nbsp;fotobudka na jednej imprezie.</p>
             <p class="pk-price"><small>od</small> 3&nbsp;990&nbsp;zł</p>
             <ul class="pk-list">
@@ -1261,11 +1266,11 @@ figure{margin:0}
               <p class="pk-gift-t">Gratis: dowolna fotobudka</p>
               <p>360°, fotolustro albo AI w&nbsp;cenie kasyna.</p>
             </div>
-            <a class="btn btn-primary" href="#fcard">Wybierz pakiet</a>
+            <a class="btn btn-primary" href="#fcard">Zapytaj o&nbsp;ofertę</a>
           </article>
 
           <article class="pk-item" data-reveal style="--d:180ms">
-            <h3 class="pk-name">Pakiet VIP</h3>
+            <div class="gr-top"><svg class="gr-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34L4.500 15l10.500 8L24 8l9 15 10.500-8L40 34z"/><path d="M8 41h32"/><circle cx="24" cy="27" r="2.500" fill="currentColor" stroke="none"/></svg><h3 class="pk-name">Pakiet VIP</h3></div>
             <p class="pk-for">Wielki Gatsby i&nbsp;pełna integracja: całe kasyno w&nbsp;stylizacji lat 20. na gale i&nbsp;eventy firmowe.</p>
             <p class="pk-price pk-price-text">Wycena indywidualna</p>
             <ul class="pk-list">
@@ -1277,7 +1282,7 @@ figure{margin:0}
               <p class="pk-gift-t">Gratis: atrakcje dodatkowe</p>
               <p>Fotobudka i&nbsp;telefon życzeń.</p>
             </div>
-            <a class="btn btn-tonal" href="#fcard">Zapytaj o&nbsp;ofertę VIP</a>
+            <a class="btn btn-tonal" href="#fcard">Zapytaj o&nbsp;ofertę</a>
           </article>
         </div>
 
