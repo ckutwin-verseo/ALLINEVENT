@@ -740,19 +740,19 @@ figure{margin:0}
 .phero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0,rgba(0,0,0,0) 170px),linear-gradient(180deg,rgba(22,23,31,.48) 66%,#000 95%)}
 .phero .wrap{width:100%}
 .phero h1{color:#fff;font-size:clamp(2.5616rem,.9781rem + 3.726vw,4.3125rem);line-height:1.04;text-shadow:0 2px 18px rgba(12,13,18,.5)}
-.phero .lead{max-width:640px;margin:24px auto 0;font-size:1.125rem;color:#D6D8E0;text-shadow:0 2px 18px rgba(12,13,18,.5)}
+.phero .lead{max-width:640px;margin:24px auto 0;font-size:1rem;color:#D6D8E0;text-shadow:0 2px 18px rgba(12,13,18,.5)}
 @media (max-width:767px){
   .phero{min-height:380px;padding-bottom:40px}
   .phero .lead{font-size:1rem}
 }
 </style>
 <style>
-/* Kontakt: czarna sekcja, po lewej biała karta formularza, po prawej nagłówek i dane kontaktowe, pod spodem mapa */
-.kp{padding:0 0 clamp(56px,6vw,96px)}
-.kp .kt-grid{grid-template-columns:minmax(0,742fr) minmax(0,529fr);column-gap:clamp(24px,4.4vw,64px)}
-.kp .kt-card{grid-column:1;grid-row:1 / 3}
-.kp .kt-head{grid-column:2;grid-row:1}
-.kp .kt-more{grid-column:2;grid-row:2;margin-top:clamp(28px,3vw,40px)}
+/* Kontakt: czarna sekcja, po lewej biała karta formularza, po prawej nagłówek i dane kontaktowe */
+.kp{padding:0 0 clamp(56px,6vw,96px);background:#000}
+/* Karta formularza ma 6 z 12 kolumn, dokładnie tyle co w Cenniku i na stronie głównej */
+.kp .kt-card{grid-column:1 / 7;grid-row:1 / 3}
+.kp .kt-head{grid-column:8 / 13;grid-row:1}
+.kp .kt-more{grid-column:8 / 13;grid-row:2;margin-top:clamp(28px,3vw,40px)}
 .kt-req{color:var(--brand)}
 .kp-list{display:grid;gap:20px}
 .kp .kp-row{display:flex;align-items:center;gap:16px}
@@ -760,9 +760,6 @@ figure{margin:0}
 .kp .kp-row small{line-height:1.4}
 /* e-mail i adres nie są linkami, więc bez podkreślenia po najechaniu */
 .kp div.kt-phone:hover strong{text-decoration-color:transparent}
-.kp-route{margin-top:32px}
-.mapa{background:#E5E3DF}
-.mapa iframe{display:block;width:100%;height:600px;border:0}
 @media (max-width:1023px){
   .kp .kt-grid{grid-template-columns:minmax(0,1fr)}
   .kp .kt-head{grid-column:1;grid-row:1}
@@ -770,8 +767,6 @@ figure{margin:0}
   .kp .kt-more{grid-column:1;grid-row:3}
 }
 @media (max-width:767px){
-  .mapa iframe{height:420px}
-  .kp-route{width:100%}
 }
 </style>
 </head>
@@ -821,7 +816,7 @@ figure{margin:0}
               </div>
             </div>
           </li>
-          <li><a class="nav-link" href="/#pakiety">Cennik</a></li>
+          <li><a class="nav-link" href="/cennik/">Cennik</a></li>
           <li><a class="nav-link" href="/galeria/">Galeria</a></li>
           <li><a class="nav-link" href="/kontakt/" aria-current="page">Kontakt</a></li>
         </ul>
@@ -850,7 +845,7 @@ figure{margin:0}
         <a href="/atrakcje/dodatki/" data-podstrona>Dodatki</a>
       </div>
     </li>
-    <li><a href="/#pakiety">Cennik</a></li>
+    <li><a href="/cennik/">Cennik</a></li>
     <li><a href="/galeria/">Galeria</a></li>
     <li><a href="/kontakt/" aria-current="page">Kontakt</a></li>
   </ul>
@@ -965,15 +960,10 @@ figure{margin:0}
             </div>
           </li>
         </ul>
-        <a class="btn btn-tonal kp-route" href="#mapa">Sprawdź jak dojechać</a>
       </div>
     </div>
   </section>
 
-  <!-- MAPA: jak na v-stage (Warszawa jako zaślepka, dopóki nie ma adresu) -->
-  <section class="mapa" id="mapa" aria-label="Mapa dojazdu">
-    <iframe src="https://maps.google.com/maps?q=Warszawa&amp;z=13&amp;hl=pl&amp;output=embed" title="Mapa dojazdu do biura" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-  </section>
 </main>
 
 <!-- STOPKA: czarna; marka z krótkim opisem, atrakcje, skróty i kontakt; na dole prawa autorskie i polityka prywatności.
@@ -996,7 +986,7 @@ figure{margin:0}
       <nav class="ft-col" aria-label="Na skróty">
         <h2 class="ft-h">Na skróty</h2>
         <ul>
-          <li><a href="/#pakiety">Cennik</a></li>
+          <li><a href="/cennik/">Cennik</a></li>
           <li><a href="/galeria/">Galeria</a></li>
           <li><a href="/#faq">Pytania przed rezerwacją</a></li>
           <li><a href="/kontakt/" aria-current="page">Kontakt</a></li>

@@ -684,13 +684,9 @@ figure{margin:0}
 </style>
 <style>
 /* ===== Ciemne sekcje bez białych kafelków =====
-   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka, na czarno-białym, mocno przyciemnionym zdjęciu:
+   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka i bez zdjęcia w tle:
    czarne tło i jasne teksty. Biały zostaje tylko formularz kontaktowy. Ciemne kafelki ze zdjęciami zostają. */
-:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:var(--black);color:var(--on-dark-2)}
-/* Zdjęcia z głównej makiety wracają jako tło: czarno-białe i mocno przyciemnione (90% czerni) */
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg{background:#000}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg img{filter:grayscale(1)}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg::after{background:rgba(0,0,0,.9)}
+:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:#000;color:var(--on-dark-2)}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :is(h2,h3){color:#fff}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :focus-visible{outline-color:#fff}
 .akar-card,.ksn-card,.faq-card,.pk-card{padding:0;border-radius:0;background:none;box-shadow:none}
@@ -771,7 +767,7 @@ figure{margin:0}
               </div>
             </div>
           </li>
-          <li><a class="nav-link" href="#pakiety">Cennik</a></li>
+          <li><a class="nav-link" href="/cennik/">Cennik</a></li>
           <li><a class="nav-link" href="/galeria/">Galeria</a></li>
           <li><a class="nav-link" href="/kontakt/">Kontakt</a></li>
         </ul>
@@ -800,7 +796,7 @@ figure{margin:0}
         <a href="/atrakcje/dodatki/" data-podstrona>Dodatki</a>
       </div>
     </li>
-    <li><a href="#pakiety">Cennik</a></li>
+    <li><a href="/cennik/">Cennik</a></li>
     <li><a href="/galeria/">Galeria</a></li>
     <li><a href="/kontakt/">Kontakt</a></li>
   </ul>
@@ -991,7 +987,6 @@ figure{margin:0}
 
   <!-- ATRAKCJE, WARIANT 3 (próba): ta sama karuzela w białym, nieprzezroczystym kafelku na kolorowym zdjęciu w tle -->
   <section class="sec akar akar-kafel" id="atrakcje-kafel" aria-labelledby="akar-title-2">
-    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-atrakcje-impreza.jpg" srcset="img/tlo-atrakcje-impreza-900.jpg 900w, img/tlo-atrakcje-impreza.jpg 1800w" sizes="100vw" alt="" width="1800" height="1013" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="akar-card">
       <div class="akar-grid">
@@ -1077,7 +1072,7 @@ figure{margin:0}
             <div class="okz-buy">
               <p class="okz-price">od <strong>499&nbsp;zł</strong></p>
               <a class="btn btn-primary" href="#fcard">Zapytaj o&nbsp;termin</a>
-              <a class="btn btn-tonal" href="#pakiety">Cennik</a>
+              <a class="btn btn-tonal" href="/cennik/">Cennik</a>
             </div>
           </div>
         </div>
@@ -1090,7 +1085,7 @@ figure{margin:0}
             <div class="okz-buy">
               <p class="okz-price">od <strong>499&nbsp;zł</strong></p>
               <a class="btn btn-primary" href="#fcard">Zapytaj o&nbsp;termin</a>
-              <a class="btn btn-tonal" href="#pakiety">Cennik</a>
+              <a class="btn btn-tonal" href="/cennik/">Cennik</a>
             </div>
           </div>
         </div>
@@ -1103,7 +1098,7 @@ figure{margin:0}
             <div class="okz-buy">
               <p class="okz-price">od <strong>499&nbsp;zł</strong></p>
               <a class="btn btn-primary" href="#fcard">Zapytaj o&nbsp;termin</a>
-              <a class="btn btn-tonal" href="#pakiety">Cennik</a>
+              <a class="btn btn-tonal" href="/cennik/">Cennik</a>
             </div>
           </div>
         </div>
@@ -1116,7 +1111,7 @@ figure{margin:0}
             <div class="okz-buy">
               <p class="okz-price">od <strong>499&nbsp;zł</strong></p>
               <a class="btn btn-primary" href="#fcard">Zapytaj o&nbsp;termin</a>
-              <a class="btn btn-tonal" href="#pakiety">Cennik</a>
+              <a class="btn btn-tonal" href="/cennik/">Cennik</a>
             </div>
           </div>
         </div>
@@ -1127,7 +1122,6 @@ figure{margin:0}
 
   <!-- KASYNO Z KRUPIERAMI: kolorowe zdjęcie w tle; dwa białe kafelki: (1) nagłówek, tekst, zdjęcie i stoły, (2) przebieg gry -->
   <section class="sec kasyno" id="kasyno" aria-labelledby="ksn-title">
-    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-kasyno-ruletka.jpg" srcset="img/tlo-kasyno-ruletka-1000.jpg 1000w, img/tlo-kasyno-ruletka.jpg 2000w" sizes="100vw" alt="" width="2000" height="938" loading="lazy" decoding="async"></span>
     <div class="wrap ksn-cards">
       <div class="ksn-grid ksn-card">
       <h2 class="h2 ksn-title" id="ksn-title" data-reveal>Przy stołach stoją zawodowi krupierzy</h2>
@@ -1226,7 +1220,6 @@ figure{margin:0}
        (środkowy, najczęściej wybierany, na ciemnym kafelku ze zdjęciem żetonów), pod nimi uwagi o łączeniu ofert i dojeździe.
        Nazwy, ceny i gratisy ze stagingu; opisy pakietów dopisane (tam był lorem ipsum), wszystko do potwierdzenia z klientem -->
   <section class="sec pakiety" id="pakiety" aria-labelledby="pk-title">
-    <span class="atr-bg" aria-hidden="true"><img src="img/hero-blackjack-krupier.jpg" srcset="img/hero-blackjack-krupier-1000.jpg 1000w, img/hero-blackjack-krupier.jpg 2048w" sizes="100vw" alt="" width="2048" height="1367" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="pk-card">
         <div class="pk-head" data-reveal>
@@ -1336,7 +1329,6 @@ figure{margin:0}
 
   <!-- FAQ: jasna sekcja; wyśrodkowany nagłówek i dwie kolumny pytań bez kategorii, odpowiedzi tylko z materiałów klienta -->
   <section class="sec faq" id="faq" aria-labelledby="faq-title">
-    <span class="atr-bg" aria-hidden="true"><img src="img/tlo-faq-impreza.jpg" srcset="img/tlo-faq-impreza-1200.jpg 1200w, img/tlo-faq-impreza.jpg 2400w" sizes="100vw" alt="" width="2400" height="1194" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="faq-card">
       <div class="faq-head" data-reveal>
@@ -1502,7 +1494,7 @@ figure{margin:0}
       <nav class="ft-col" aria-label="Na skróty">
         <h2 class="ft-h">Na skróty</h2>
         <ul>
-          <li><a href="#pakiety">Cennik</a></li>
+          <li><a href="/cennik/">Cennik</a></li>
           <li><a href="/galeria/">Galeria</a></li>
           <li><a href="#faq">Pytania przed rezerwacją</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
