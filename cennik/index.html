@@ -684,13 +684,9 @@ figure{margin:0}
 </style>
 <style>
 /* ===== Ciemne sekcje bez białych kafelków =====
-   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka, na czarno-białym, mocno przyciemnionym zdjęciu:
+   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka i bez zdjęcia w tle:
    czarne tło i jasne teksty. Biały zostaje tylko formularz kontaktowy. Ciemne kafelki ze zdjęciami zostają. */
-:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:var(--black);color:var(--on-dark-2)}
-/* Zdjęcia z głównej makiety wracają jako tło: czarno-białe i mocno przyciemnione (90% czerni) */
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg{background:#000}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg img{filter:grayscale(1)}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg::after{background:rgba(0,0,0,.9)}
+:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:#000;color:var(--on-dark-2)}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :is(h2,h3){color:#fff}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :focus-visible{outline-color:#fff}
 .akar-card,.ksn-card,.faq-card,.pk-card{padding:0;border-radius:0;background:none;box-shadow:none}
@@ -776,7 +772,7 @@ figure{margin:0}
 .cn-body .btn{margin-top:8px;padding-inline:16px}
 .cn-note{max-width:72ch;margin:clamp(28px,3vw,40px) auto 0;text-align:center;font-size:.9375rem;line-height:1.6;color:#fff}
 
-/* Tła: usługi i dojazd na czystej czerni bez zdjęcia; pakiety dziedziczą tło ze strony głównej */
+/* Tła: usługi, pakiety i dojazd na czystej czerni bez zdjęcia */
 #uslugi,#dojazd{background:#000}
 /* Odstępy: jedna wartość u góry i u dołu każdej sekcji pod hero, większa niż na stronie głównej */
 :root{--sec:clamp(88px,3.5rem + 6vw,168px)}
@@ -1008,7 +1004,6 @@ main > .sec{padding-block:var(--sec)}
 
   <!-- PAKIETY: te same trzy pakiety co na stronie głównej (zmiany cen wprowadzać w obu miejscach) -->
   <section class="sec pakiety" id="pakiety" aria-labelledby="pk-title">
-    <span class="atr-bg" aria-hidden="true"><img src="/img/hero-blackjack-krupier.jpg" srcset="/img/hero-blackjack-krupier-1000.jpg 1000w, /img/hero-blackjack-krupier.jpg 2048w" sizes="100vw" alt="" width="2048" height="1367" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="pk-card">
         <div class="pk-head" data-reveal>

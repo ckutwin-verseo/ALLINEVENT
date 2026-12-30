@@ -684,13 +684,9 @@ figure{margin:0}
 </style>
 <style>
 /* ===== Ciemne sekcje bez białych kafelków =====
-   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka, na czarno-białym, mocno przyciemnionym zdjęciu:
+   Sekcje, które miały treść w białym kafelku (Atrakcje, Kasyno, Pakiety, Pytania), są bez kafelka i bez zdjęcia w tle:
    czarne tło i jasne teksty. Biały zostaje tylko formularz kontaktowy. Ciemne kafelki ze zdjęciami zostają. */
-:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:var(--black);color:var(--on-dark-2)}
-/* Zdjęcia z głównej makiety wracają jako tło: czarno-białe i mocno przyciemnione (90% czerni) */
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg{background:#000}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg img{filter:grayscale(1)}
-:is(.akar-kafel,.kasyno,.faq,.pakiety) .atr-bg::after{background:rgba(0,0,0,.9)}
+:is(.akar-kafel,.kasyno,.faq,.pakiety){padding-block:var(--sec);background:#000;color:var(--on-dark-2)}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :is(h2,h3){color:#fff}
 :is(.akar-kafel,.kasyno,.faq,.pakiety) :focus-visible{outline-color:#fff}
 .akar-card,.ksn-card,.faq-card,.pk-card{padding:0;border-radius:0;background:none;box-shadow:none}
@@ -917,7 +913,6 @@ figure{margin:0}
        (2) krupierzy: zdjęcie, tekst i przebieg kasyna na osi z żetonami; pod spodem pasek „Nikt nie gra o pieniądze”.
        Zasady gier opisane ogólnie. Do potwierdzenia z klientem: jaka gra w kości, który stół jest podwójny, ile stołów w pakiecie podstawowym -->
   <div class="kasyno ksn-sub">
-    <span class="atr-bg" aria-hidden="true"><img src="/img/tlo-kasyno-ruletka.jpg" srcset="/img/tlo-kasyno-ruletka-1000.jpg 1000w, /img/tlo-kasyno-ruletka.jpg 2000w" sizes="100vw" alt="" width="2000" height="938" loading="lazy" decoding="async"></span>
     <div class="wrap ksn-cards">
 
       <section class="ksn-card ksn-gry" id="gry" aria-labelledby="gry-title">
@@ -1004,7 +999,6 @@ figure{margin:0}
        (pierwszy na ciemnym kafelku ze zdjęciem żetonów), pod nimi uwaga o łączeniu ofert i dojeździe.
        Nazwy, ceny i gratisy ze stagingu, opisy jak na stronie głównej; „od liczby stołów i czasu gry” do potwierdzenia z klientem -->
   <section class="sec pakiety" id="pakiety" aria-labelledby="pk-title">
-    <span class="atr-bg" aria-hidden="true"><img src="/img/hero-blackjack-krupier.jpg" srcset="/img/hero-blackjack-krupier-1000.jpg 1000w, /img/hero-blackjack-krupier.jpg 2048w" sizes="100vw" alt="" width="2048" height="1367" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="pk-card">
         <div class="pk-head" data-reveal>
@@ -1082,7 +1076,6 @@ figure{margin:0}
 
   <!-- PYTANIA O KASYNO: czarne tło z czarno-białym zdjęciem z imprezy jak na stronie głównej; wyśrodkowany nagłówek, dwie kolumny pytań, odpowiedzi tylko z materiałów klienta -->
   <section class="sec faq" id="faq" aria-labelledby="faq-title">
-    <span class="atr-bg" aria-hidden="true"><img src="/img/tlo-faq-impreza.jpg" srcset="/img/tlo-faq-impreza-1200.jpg 1200w, /img/tlo-faq-impreza.jpg 2400w" sizes="100vw" alt="" width="2400" height="1194" loading="lazy" decoding="async"></span>
     <div class="wrap">
       <div class="faq-card">
       <div class="faq-head" data-reveal>
